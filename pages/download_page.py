@@ -6,4 +6,7 @@ class DownLoadPage(BasePage):
     locators = DownLoadPageLocators()
 
     def download_file(self, locator):
-        self.element_is_visible(locator).click()
+        element = self.element_is_clickable(locator)
+        file_name = element.text
+        element.click()
+        return file_name

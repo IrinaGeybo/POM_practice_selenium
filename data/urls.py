@@ -6,3 +6,4 @@ class Urls:
     DOWNLOAD_URL = urljoin(BASE_URL, "/download")
     UPLOAD_URL = urljoin(BASE_URL, "/upload")
     ALERT_URL = urljoin(BASE_URL, "/javascript_alerts")
+    DROPDOWN_URL = urljoin(BASE_URL, "/dropdown")
